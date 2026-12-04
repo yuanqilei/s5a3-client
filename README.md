@@ -1,5 +1,7 @@
 # S5A3 Client（客户端补丁与版本清单）
 
+> ✅ **V218 双版本客户端发行（2026-12-04）**：选择 [Pack A（无剑影）](https://github.com/yuanqilei/s5a3-client/releases/tag/client-v218-public-dual-release-20261204) 或 Pack B（含剑影），两包二选一，不要混装。两包共用同一份 Go 服务端程序；服务端根据实际 PVF 自动判定 `sword_ghost_enabled`。来源、摘要与导入注意事项见 [`resources/client-v218-public-dual-release-20261204/`](resources/client-v218-public-dual-release-20261204/)。上游发行：[Cec1c/ServerS5A3](https://github.com/Cec1c/ServerS5A3/releases/tag/client-v218-public-dual-release-20261204)。
+
 > ✅ **已发布（2026-11-20）**：三个公开资产见
 > [client-v216-20261119](https://github.com/yuanqilei/s5a3-client/releases/tag/client-v216-20261119)（PVF 66482976 / v216 补丁 / 登录器 1.0.16）。
 > `profile.json` 含服务器地址，不随 Release 公开。

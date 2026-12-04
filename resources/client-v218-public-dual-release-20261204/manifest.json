@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "version": "V218",
+  "source": {
+    "repository": "Cec1c/ServerS5A3",
+    "release_tag": "client-v218-public-dual-release-20261204",
+    "commit": "feae866618716712f47e6537b9fd76fe85726747"
+  },
+  "target": {
+    "repository": "yuanqilei/s5a3-client",
+    "release_tag": "client-v218-public-dual-release-20261204"
+  },
+  "assets": [
+    {
+      "variant": "Pack A - no SwordGhost",
+      "filename": "ServerS5A3-V218-PackA-NoSwordGhost-20261204.zip",
+      "bytes": 156568903,
+      "sha256": "d474934962fe215018545d6b4a8493efbcd4b8ef23a46089b8f874fa1ed735e6",
+      "exe_bytes": 113922048,
+      "exe_sha256": "1b457d1e7e77a844279529adf25158eb236caaaf924a08b560e3076e48f3b400",
+      "pvf_bytes": 131912945,
+      "pvf_sha256": "7ae3ce7cdd178152322d3c40e3518a907c82b33b17d413d302b0e40ec875dcd5"
+    },
+    {
+      "variant": "Pack B - with SwordGhost",
+      "filename": "ServerS5A3-V218-PackB-WithSwordGhost-20261204.zip",
+      "bytes": 984879034,
+      "sha256": "b3cc511912cdade90197e6d10bc367c5fd8de5761c37dfe3dec1900de1fa8564",
+      "exe_bytes": 114200576,
+      "exe_sha256": "670f9d2309e7fff918e0e88846f9c34a19c40851bf0d9d10084febb6bf279e77",
+      "pvf_bytes": 134084704,
+      "pvf_sha256": "ac205ae191ab99f6fd6ad96d3093e948df0cde769197c22521b5fcc4066e8f18"
+    },
+    {
+      "filename": "SHA256SUMS.txt",
+      "bytes": 1169,
+      "sha256": "ad0793a019fab92a7774c70446e197cf81f02a59afa75ff86545ba56394f056d"
+    }
+  ],
+  "compatibility": {
+    "packs_are_mutually_exclusive": true,
+    "same_server_binary_for_both_variants": true,
+    "sword_ghost_enabled_derived_from_actual_pvf": true,
+    "gameplay_acceptance": "separate from automated validation; verify in deployment records"
+  }
+}
