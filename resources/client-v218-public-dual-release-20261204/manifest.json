@@ -12,19 +12,14 @@
   },
   "assets": [
     {
-      "variant": "Pack B - with SwordGhost",
-      "filename": "ServerS5A3-V218-PackB-WithSwordGhost-20261204.zip",
-      "bytes": 984879034,
-      "sha256": "b3cc511912cdade90197e6d10bc367c5fd8de5761c37dfe3dec1900de1fa8564",
-      "exe_bytes": 114200576,
-      "exe_sha256": "670f9d2309e7fff918e0e88846f9c34a19c40851bf0d9d10084febb6bf279e77",
-      "pvf_bytes": 134084704,
-      "pvf_sha256": "ac205ae191ab99f6fd6ad96d3093e948df0cde769197c22521b5fcc4066e8f18"
+      "variant": "Pack A - without SwordGhost",
+      "filename": "ServerS5A3-V218-PackA-NoSwordGhost-20261204.zip",
+      "bytes": 190189844,
+      "sha256": "b7a901f562ed5eba779b0cc168b92d00f4de98d659cca0330ed946a8a34101dd"
     }
   ],
   "compatibility": {
-    "variant": "Pack B - with SwordGhost",
-    "sword_ghost_enabled_derived_from_actual_pvf": true,
-    "gameplay_acceptance": "Not verified in this cleanup"
+    "variant": "Pack A - without SwordGhost",
+    "sword_ghost_enabled_derived_from_actual_pvf": false
   }
 }
