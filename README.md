@@ -1,15 +1,20 @@
-# 仙人90客户端 — V218 无剑影
+# 仙人90客户端 — V221 剑影版
 
-本仓库仅分发 Pack A（无剑影）。已移除含剑影包（Pack B）及对应热修补丁。
+[下载 ServerS5A3-V221-PackB-WithSwordGhost-20261217.zip](https://github.com/yuanqilei/s5a3-client/releases/download/client-v221-public-dual-release-20261217/ServerS5A3-V221-PackB-WithSwordGhost-20261217.zip)
 
-[下载无剑影包](https://github.com/yuanqilei/s5a3-client/releases/download/client-v218-public-dual-release-20261204/ServerS5A3-V218-PackA-NoSwordGhost-20261204.zip)
+SHA256: ade7bf27619798e16555d197d6828d1350ef296da3e8df291628d0ee4b0dee22
 
-文件：ServerS5A3-V218-PackA-NoSwordGhost-20261204.zip
-字节数：190189844
-SHA-256：b7a901f562ed5eba779b0cc168b92d00f4de98d659cca0330ed946a8a34101dd
+Pack B 含剑影，完整补丁 1,018,580,454 字节，无需合并。请在干净的客户端副本安装，勿与其他版本混用。部署时使用同包 DNF.exe 和 Script.pvf，并重新生成服务器配置。
 
-来源：Cec1c/ServerS5A3，client-v218-public-dual-release-20261204。保留原标签以兼容现有链接。
+```text
+df23a3f1973107e0304d93150fa9ddab30a0c14bd590c39bd78d6f3cb41043ef  DNF.exe
+fb71da21ad46c38d513d1c0739d329cfa036887c24533ae0abbd040809529957  Script.pvf
+```
 
-登录器与 GM 源码：https://github.com/yuanqilei/purplemagic-nexus
+[GitHub 发行版](https://github.com/yuanqilei/s5a3-client/releases/tag/client-v221-public-dual-release-20261217) · [上游说明](https://github.com/Cec1c/ServerS5A3/releases/tag/client-v221-public-dual-release-20261217) · [登录器与 GM](https://github.com/yuanqilei/purplemagic-nexus)
 
-仓库根 SHA256SUMS.txt 校验文本文件；ZIP 摘要见上。
+## 开源许可
+
+本仓库仅对项目方拥有著作权且有权授权的原创源代码采用 [GNU GPL v3.0](LICENSE)（`GPL-3.0-only`）。
+
+本声明不覆盖下载链接指向的客户端发行包、第三方游戏资源或其他第三方内容。第三方内容保留各自的版权声明，适用其原有许可。
